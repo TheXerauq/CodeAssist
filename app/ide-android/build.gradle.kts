@@ -810,7 +810,6 @@ android {
     }
 
     buildTypes {
-        getByName("debug").applicationIdSuffix = ".dev"
         getByName("release") {
             // R8 shrinks the shipping build. The app reaches most of its toolchain (Kotlin compiler, IntelliJ
             // platform, JDT, D8/R8, bundletool) and the libraries user code links against by NAME, through
